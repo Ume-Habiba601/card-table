@@ -1,0 +1,31 @@
+table,th , td{
+    border: 1x solid black;
+    border-collapse: collapse;
+    background-color: rgb(49, 38, 115);
+    padding: 20px;
+}
+
+#a{
+    color: rgba(28, 121, 187, 0.945);
+    background-color: rgb(172, 172, 246);
+}
+.c{
+    background-color: rgb(70, 70, 182);
+    color: brown;
+    border: 1px solid black;
+}
+td{
+    color: black;
+}
+#e{
+    background-color: yellow;
+}
+.k{
+    background-color: gray;
+
+}
+#l{
+    color: brown;
+    background-color: gray;
+    border: 1px solid black;
+}
